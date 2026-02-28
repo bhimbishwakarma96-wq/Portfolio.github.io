@@ -1,163 +1,175 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BhimBahadur_Portfolio</title>
-<style>
-body {
-  margin:0;
-  font-family: Arial, sans-serif;
-  background:#0f172a;
-  color:white;
-}
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BhimBahadur_Portfolio</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: white;
+      }
 
-header {
-  position:fixed;
-  width:100%;
-  top:0;
-  background:#020617;
-  display:flex;
-  justify-content:space-around;
-  padding:15px 40px;
-}
+      header {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        background: #020617;
+        display: flex;
+        justify-content: space-around;
+        padding: 15px 40px;
+      }
 
-nav a {
-  color:white;
-  margin-left:20px;
-  text-decoration:none;
-}
+      nav a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+      }
 
-nav a:hover {
-  color:#38bdf8;
-}
+      nav a:hover {
+        color: #38bdf8;
+      }
 
-section {
-  padding:80px 40px;
-}
+      section {
+        padding: 80px 40px;
+      }
 
-.hero {
-  margin-top: 2rem;
-  text-align:center;
-}
+      .hero {
+        margin-top: 2rem;
+        text-align: center;
+      }
 
-.hero img {
-  width:150px;
-  height:150px;
-  border-radius:50%;
-}
+      .hero img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+      }
 
-.skills, .projects {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-  gap:20px;
-}
+      .skills,
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+      }
 
-.card {
-  background:#1e293b;
-  padding:20px;
-  border-radius:10px;
-}
+      .card {
+        background: #1e293b;
+        padding: 20px;
+        border-radius: 10px;
+      }
 
-.card:hover {
-  transform:scale(1.05);
-}
+      .card:hover {
+        transform: scale(1.05);
+      }
 
-button {
-  padding:10px 20px;
-  background:#38bdf8;
-  border:none;
-}
-</style>
-</head>
-<body>
+      button {
+        padding: 10px 20px;
+        background: #38bdf8;
+        border: none;
+      }
 
-<header>
-<h2>Bhim Bahadur B.K.</h2>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
+      video{
+        width: 400px;
+        height: 400px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h2>Bhim Bahadur B.K.</h2>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-<section class="hero" id="home">
-<img src="pp.jpeg">
-<h1>Bhim Bahadur B.K.</h1>
-<p>BIT Student • Future Software Engineer</p>
-<p>Email: bishwakarmabhim296@email.com</p>
-<p>Phone: 9701686855</p>
-<p>Kathmandu, Nepal</p>
-</section>
+    <section class="hero" id="home">
+      <img src="pp.jpeg" />
+      <h1>Bhim Bahadur B.K.</h1>
+      <p>BIT Student • Future Software Engineer</p>
+      <p>Email: bishwakarmabhim296@email.com</p>
+      <p>Phone: 9701686855</p>
+      <p>Kathmandu, Nepal</p>
+    </section>
 
-<section id="about">
-<h2>About Me</h2>
-<p>I am a BIT student passionate about technology and software development. I enjoy learning programming and building projects. My goal is to become a skilled developer in the future. I am interested in web development and AI.</p>
-</section>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a BIT student passionate about technology and software development.
+        I enjoy learning programming and building projects. My goal is to become
+        a skilled developer in the future. I am interested in web development
+        and AI.
+      </p>
+      <video src="intro.mp4" controls></video>
+    </section>
 
-<section id="skills">
-<h2>Skills</h2>
-<div class="skills">
-<div class="card">
-<h3>Programming</h3>
-<ul>
-<li>C++</li>
-<li>HTML</li>
-<li>CSS</li>
-</ul>
-</div>
-<div class="card">
-<h3>Tools</h3>
-<ul>
-<li>VS Code</li>
-<li>GitHub</li>
-<li>MS Office</li>
-</ul>
-</div>
-<div class="card">
-<h3>Soft Skills</h3>
-<ul>
-<li>Communication</li>
-<li>Teamwork</li>
-<li>Problem Solving</li>
-</ul>
-</div>
-<div class="card">
-<h3>Learning</h3>
-<ul>
-<li>CSS</li>
-<li>Html</li>
-<li>Web Design</li>
-</ul>
-</div>
-</div>
-</section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="card">
+          <h3>Programming</h3>
+          <ul>
+            <li>C++</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <ul>
+            <li>VS Code</li>
+            <li>GitHub</li>
+            <li>MS Office</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Learning</h3>
+          <ul>
+            <li>CSS</li>
+            <li>Html</li>
+            <li>Web Design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-<section id="projects">
-<h2>Projects</h2>
-<div class="projects">
-<div class="card">
-<h3>Calculator</h3>
-<p>Simple calculator using C++.</p>
-</div>
-<div class="card">
-<h3>Portfolio</h3>
-<p>Personal portfolio website.</p>
-</div>
-<div class="card">
-<h3>Student Result System</h3>
-<p>Basic result management system.</p>
-</div>
-</div>
-</section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Calculator</h3>
+          <p>Simple calculator using C++.</p>
+        </div>
+        <div class="card">
+          <h3>Portfolio</h3>
+          <p>Personal portfolio website.</p>
+        </div>
+        <div class="card">
+          <h3>Student Result System</h3>
+          <p>Basic result management system.</p>
+        </div>
+      </div>
+    </section>
 
-<section id="contact">
-<h2>Contact</h2>
-<a href="https://wa.me/9779863498279"><button>Chat with me on WhatsApp</button></a>
-<p><a href="mailto:bhimbishwakarma296@email.com">Email Me</a></p>
-</section>
-
-</body>
+    <section id="contact">
+      <h2>Contact</h2>
+      <a href="https://wa.me/9779863498279"
+        ><button>Chat with me on WhatsApp</button></a
+      >
+      <p><a href="mailto:bhimbishwakarma296@email.com">Email Me</a></p>
+    </section>
+  </body>
 </html>
